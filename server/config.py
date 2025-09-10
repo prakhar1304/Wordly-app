@@ -1,6 +1,3 @@
-"""
-Configuration settings for the FastAPI server.
-"""
 from pydantic_settings import BaseSettings
 from typing import List
 import os
@@ -22,6 +19,8 @@ class Settings(BaseSettings):
         "http://127.0.0.1:3000",
         "http://127.0.0.1:8081",
     ]
+    
+    GEMINI_API_KEY: str = ""
     
     class Config:
         env_file = ".env"
